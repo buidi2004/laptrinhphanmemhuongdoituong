@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CloudServiceStore.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+601717b90c7b1daa31c970f9679dbd7470fa8489")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+47d2e5ac11d7ac18c16bd772ae5ad2cc2683b82b")]
 [assembly: System.Reflection.AssemblyProductAttribute("CloudServiceStore.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CloudServiceStore.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

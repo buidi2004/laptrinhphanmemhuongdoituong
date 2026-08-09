@@ -15,6 +15,8 @@ public class OrderRequest
     public decimal SubTotal { get; set; }
     public decimal TotalAmount { get; set; }
     public DateTime CreatedAt { get; set; }
+    public string? ControlPanelUrl { get; set; }
+    public string? ControlPanelToken { get; set; }
     
     public AppUser User { get; set; } = null!;
     public ServicePlan ServicePlan { get; set; } = null!;

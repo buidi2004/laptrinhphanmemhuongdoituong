@@ -4,6 +4,7 @@ using System.Threading.Tasks;
 using CloudServiceStore.Application.Features.Backups.Commands.ScheduleBackup;
 using CloudServiceStore.Application.Features.Backups.Queries.GetBackupsForOrder;
 using CloudServiceStore.Application.Features.Uptime.Queries.GetOrderUptime;
+using CloudServiceStore.Application.Features.ControlPanel.Commands.GenerateControlPanelToken;
 using CloudServiceStore.Application.Features.Orders.Commands.Checkout;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
@@ -50,5 +51,14 @@ public class OrdersController : ControllerBase
     {
         var uptime = await _mediator.Send(new GetOrderUptimeQuery(id), ct);
         return Ok(uptime);
+    }
+
+    // --- CONTROL PANEL ---
+
+    [HttpPost("{id:guid}/control-panel/access-token")]
+    public async Task<IActionResult> GenerateControlPanelToken(Guid id, CancellationToken ct)
+    {
+        var url = await _mediator.Send(new GenerateControlPanelTokenCommand(id), ct);
+        return Ok(new { loginUrl = url });
     }
 }
